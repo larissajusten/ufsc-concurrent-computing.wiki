@@ -14,6 +14,5 @@ Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados
 
 **Aulas:**
 - Semana 1 - Introdução; Apresentação da disciplina; Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
-  - ✅ Questionário (04/11)
-  - ✅ VPL - Ordenação de Vetor (08/11)
-  - ✅ GitHub Classroom - Jogo da Forca (04/11)
+  - 🚧 AF 1.1 - Fundamentos de programação concorrente (01/05)
+  - 🚧 AF 1.2 - Linguagem C (04/05)
