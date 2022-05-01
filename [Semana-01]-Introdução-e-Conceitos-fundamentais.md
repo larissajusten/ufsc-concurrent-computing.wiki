@@ -7,12 +7,11 @@
 - Crescimento insustentável da potência (watts) dissipada pelos processadores 
 - P = D^1,74 **==** Power Wall
 - Potência dinâmica dissipada por um chip -> P = C.f.V^2
-- 
 
-
-
-
-
+### Resultado
+- Processadores atuais possuem **múltiplos núcleos de processamento**
+- + desempenho sem grande impacto no consumo de energia
+- **O desempenho agora vem do software**
 
 ## Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
 
