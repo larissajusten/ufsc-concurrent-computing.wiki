@@ -1,7 +1,7 @@
 ## Introdução
 `Motivação`: Em muitas áreas o **desempenho** é requisito **fundamental** (Meteorologia / Sismologia / Física / Medicina) <br>
 
-![transistoresxdesempenho-no-grafico-de-tempo]()
+![transistoresxdesempenho-no-grafico-de-tempo](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/transistores-x-desempenho.png)
 
 #### Lei de Moore
 - O número de _transistores_ em um chip **dobraria a cada 24 meses** aproximadamente **=>** Mais transistores, mais desempenho <br>
