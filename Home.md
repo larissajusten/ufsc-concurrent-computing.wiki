@@ -12,7 +12,11 @@
 **Ementa:**
 Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados e exclusão mútua. Regiões críticas. Coordenação de processos e threads. Semáforos. Monitores. Troca de mensagem. Programação concorrente orientada a objeto. Deadlock. Modelos de computação concorrente.
 
+**Bibliografia:**
+- TANENBAUM, Andrew S. Sistemas operacionais modernos. 3. ed. Rio de Janeiro (RJ): Prentice-Hall
+- PACHECO, Peter. An Introduction to Parallel Programming. 1st ed. Burlington: Morgan Kaufmann, 2011. ISBN 0123742609.
+
 **Aulas:**
-- Semana 1 - Introdução; Apresentação da disciplina; Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
+- Semana 1 - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
   - 🚧 AF 1.1 - Fundamentos de programação concorrente (01/05)
   - 🚧 AF 1.2 - Linguagem C (04/05)
