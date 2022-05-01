@@ -1,0 +1,3 @@
+  - Introdução;
+  - Apresentação da disciplina;
+  - Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho;
