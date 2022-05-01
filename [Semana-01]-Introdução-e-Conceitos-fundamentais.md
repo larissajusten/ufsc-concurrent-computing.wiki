@@ -1,7 +1,7 @@
 ## Introdução
 `Motivação`: Em muitas áreas o **desempenho** é requisito **fundamental** (Meteorologia / Sismologia / Física / Medicina) <br>
 
-![transistoresxdesempenho-no-grafico-de-tempo](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/transistores-x-desempenho.png)
+![transistoresxdesempenho-no-grafico-de-tempo](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/transistores-x-desempenho.png)
 
 #### Lei de Moore
 - O número de _transistores_ em um chip **dobraria a cada 24 meses** aproximadamente **=>** Mais transistores, mais desempenho <br>
@@ -20,11 +20,11 @@
 | --- | --- |
 | condição de um sistema no qual **múltiplas tarefas** estão **logicamente ativas** em um determinado momento | condição de um sistema no qual **múltiplas tarefas** estão realmente sendo **executadas** ao mesmo tempo |
 
-![concorrencia-x-paralelismo](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/concorrencia-x-paralelismo.png)
+![concorrencia-x-paralelismo](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/concorrencia-x-paralelismo.png)
 
 **Paralelismo:** concorrência + hardware paralelo + desempenho
 
-![aplicacoes-paralelas-dentro-de-aplicacoes-concorrentes-grafico](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/aplicacoes-paralelas-dentro-de-aplicacoes-concorrentes.png)
+![aplicacoes-paralelas-dentro-de-aplicacoes-concorrentes-grafico](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/aplicacoes-paralelas-dentro-de-aplicacoes-concorrentes.png)
 
 ### Vantagens
 - Mais fácil para expressar certos problemas
@@ -58,19 +58,19 @@ Organizar a memória: UMA(centralizada) e NUMA(distribuída)
   - Comunicação via rede
 - NOW; COW; Grid/Grade; Cloud/Nuvem;
 
-![multiprocessadores-x-multicomputadores](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/multiprocessadores-x-multicomputadores.png)
+![multiprocessadores-x-multicomputadores](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/multiprocessadores-x-multicomputadores.png)
 
 ---
 ### Extração de concorrência
 - **D**ouble-Precision **A**·**X** **P**lus **Y** (DAXPY)
 - Dados dois vetores (_x_ e _y_) de números em precisão dupla e um valor escalar (_a_), calcula: `y = ax + y`
 
-![exec-concorrente-varias-tarefas](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/exec-concorrente-varias-tarefas.png)
-![exec-paralela-varias-tarefas](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/exec-paralela-varias-tarefas.png)
+![exec-concorrente-varias-tarefas](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/exec-concorrente-varias-tarefas.png)
+![exec-paralela-varias-tarefas](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/exec-paralela-varias-tarefas.png)
 
 ---
 ### Análise de desempenho
-- **Tempo(n):** tempo de execução com **n** núcleos de processamento (ex: [https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/semana-01/calc-tempo-de-exec.c#L1](calc-tempo-de-exec))
+- **Tempo(n):** tempo de execução com **n** núcleos de processamento (ex: [calc-tempo-de-exec](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/semana-01/calc-tempo-de-exec.c))
 - **Speedup(n):** ganho de desempenho da execução paralela com **n** núcleos de processamento sobre tempo de execução sequencial
   - `speedup(n) = tempo(1) / tempo(n)`
 - **Eficiência(n):** aproveitamento da plataforma
@@ -83,7 +83,7 @@ Organizar a memória: UMA(centralizada) e NUMA(distribuída)
   - parcela paralela: 1 - _f_
   - numero de processadores/núcleos: **n**
 
-![calc-lei-amdahl](https://github.dev/larissajusten/ufsc-concurrent-computing/blob/aadce549b1c6e2b33fd2a0c2ae510a8a02f604bf/wiki-images/semana-01/calc-lei-amdahl.png)
+![calc-lei-amdahl](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/calc-lei-amdahl.png)
 
 > Escalabilidade depende muito da quantidade do programa que é serial.
 
