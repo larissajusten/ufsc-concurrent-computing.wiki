@@ -85,6 +85,8 @@ Organizar a memória: UMA(centralizada) e NUMA(distribuída)
 
 ![calc-lei-amdahl](https://github.com/larissajusten/ufsc-concurrent-computing/blob/6ddebbae1bd516b538fb28c811a10ddea41ec068/wiki-images/semana-01/calc-lei-amdahl.png)
 
+![speedup-teorico](https://github.com/larissajusten/ufsc-concurrent-computing/blob/2097e5b951e6e6a7353e09c92e5b8e7e3e27ee18/wiki-images/semana-01/speedup-teorico.png)
+
 > Escalabilidade depende muito da quantidade do programa que é serial.
 
 `- parcela serial` = `+ tempo ideal` `+ desempenho`
