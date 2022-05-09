@@ -20,7 +20,7 @@ Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados
 - [Unidade 1](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BUnidade-01%5D-Introdu%C3%A7%C3%A3o-e-Conceitos-fundamentais) - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
   - ✅ AF 1.1 - Fundamentos de programação concorrente (01/05) `questionário`
   - ✅ AF 1.2 - Linguagem C (04/05) `questionário`
-- [Unidade 2] - Processos, Threads, Mutexes, Semáforos, Problemas de sincronização e deadlocks
+- [Unidade 2](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BUnidade-2%5D-Processos,-Threads,-Mutexes,-Sem%C3%A1foros,-Problemas-de-sincroniza%C3%A7%C3%A3o-e-deadlocks) - Processos, Threads, Mutexes, Semáforos, Problemas de sincronização e deadlocks
   - ✅ AF 2.1 - Processos (11/05) `exercício`
   - ✅ AF 2.2 - Threads (18/05) `exercício`
   - ✅ AF 2.3 - Processos e Threads (18/05) `questionário`
