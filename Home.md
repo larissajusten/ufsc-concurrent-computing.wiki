@@ -17,7 +17,7 @@ Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados
 - PACHECO, Peter. An Introduction to Parallel Programming. 1st ed. Burlington: Morgan Kaufmann, 2011. ISBN 0123742609.
 
 **Aulas:**
-- [Unidade 1](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BSemana-01%5D-Introdu%C3%A7%C3%A3o-e-Conceitos-fundamentais) - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
+- [Unidade 1](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BUnidade-01%5D-Introdu%C3%A7%C3%A3o-e-Conceitos-fundamentais) - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
   - ✅ AF 1.1 - Fundamentos de programação concorrente (01/05) `questionário`
   - ✅ AF 1.2 - Linguagem C (04/05) `questionário`
 - [Unidade 2] - Processos, Threads, Mutexes, Semáforos, Problemas de sincronização e deadlocks
