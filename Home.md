@@ -17,6 +17,15 @@ Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados
 - PACHECO, Peter. An Introduction to Parallel Programming. 1st ed. Burlington: Morgan Kaufmann, 2011. ISBN 0123742609.
 
 **Aulas:**
-- [Semana 1](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BSemana-01%5D-Introdu%C3%A7%C3%A3o-e-Conceitos-fundamentais) - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
-  - 🚧 AF 1.1 - Fundamentos de programação concorrente (01/05)
-  - 🚧 AF 1.2 - Linguagem C (04/05)
+- [Unidade 1](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BSemana-01%5D-Introdu%C3%A7%C3%A3o-e-Conceitos-fundamentais) - Introdução e Conceitos fundamentais: plataformas de execução, extração de concorrência e análise de desempenho
+  - ✅ AF 1.1 - Fundamentos de programação concorrente (01/05) `questionário`
+  - ✅ AF 1.2 - Linguagem C (04/05) `questionário`
+- [Unidade 2] - Processos, Threads, Mutexes, Semáforos, Problemas de sincronização e deadlocks
+  - ✅ AF 2.1 - Processos (11/05) `exercício`
+  - ✅ AF 2.2 - Threads (18/05) `exercício`
+  - ✅ AF 2.3 - Processos e Threads (18/05) `questionário`
+  - ✅ AF 2.4 - Mutexes (25/05) `exercício`
+  - ✅ AF 2.5 - Semáforos (01/06) `exercício`
+  - ✅ AF 2.6 - Mutexes e Semáforos (01/06) `questionário`
+  - ✅ AF 2.7 - Deadlocks (10/06) `questionário`
+  - ✅ AF 2.8 - Deadlocks (10/06) `exercício`
