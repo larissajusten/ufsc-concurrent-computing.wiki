@@ -1,4 +1,3 @@
-# Exclusão mútua
 ## Mutexes
 - Muito utilizado para proteger regiões críticas
 - **Evita** espera ocupada (**busy waiting**)
