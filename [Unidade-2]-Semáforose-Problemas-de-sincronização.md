@@ -1,4 +1,3 @@
-
 # Semáforos
 - Mecanismo de controle de concorrência
 - Projetado nos anos 60 por Dijkstra para permitir a sincronização entre threads
