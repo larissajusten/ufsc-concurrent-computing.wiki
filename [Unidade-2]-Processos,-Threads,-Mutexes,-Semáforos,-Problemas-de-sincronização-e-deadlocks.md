@@ -96,9 +96,93 @@
     - Semáforos (exclusão mútua e sincronização)
 
 # Exclusão mútua
+## Algoritmo de Peterson
+- Não necessita de suporte de hardware
+- `FLAG[]`: vetor que indica quais threads desejam acessar a região crítica
+  - `FLAG[0]` -> Thread0
+  - `FLAG[1]` -> Thread1
+- `TURN`: decidir qual thread terá acesso em caso de disputa
+- _Inicialmente_: `FLAG[0] = FLAG[1] = TURN = 0;`
+- Solução baseada em espera ocupada (**busy waiting**)
+  - Threads esperam em um loop de teste
+  - Uso desnecessário do processador
+- **Complexidade**:
+  - Fácil de implementar para 2 threads
+  - Complexo no caso de mais threads
 
+## Spin-locks
+- Utiliza instrução específica de hardware
+- Mecanismo de sincronização baseado em espera ocupada (**busy waiting**)
+- Executado de forma **atômica**!
+- A região crítica é protegida por uma variável em memória (ex. LOCK)
+
+## Mutexes
+- Muito utilizado para proteger regiões críticas
+- **Evita** espera ocupada (**busy waiting**)
+- **Threads** ficam **bloqueadas** aguardando sua vez
+- Tipo abstrato de dados composto de:
+  - Um valor lógico (livre ou ocupado)
+  - Uma fila de threads bloqueadas
+- Operações básicas:
+  - `lock(m)`: solicita acesso à região crítica
+  - `unlock(m)`: libera a região crítica
+
+[img estados-mutex.png]
+
+- **Atomicidade**:
+  - Funções lock() e unlock() precisam ser atômicas
+  - Implementações de mutex usam spin-locks
+- Diferentemente da solução “pura” com spin-locks, **o “problema” da espera ocupada não existe no mutex**
+-`pthread_mutex_init(...)`: Inicialização de um mutex
+-`pthread_mutex_destroy(...)`: Destruição de um mutex
+-`pthread_mutex_lock(...)`: Travar um mutex
+-`pthread_mutex_unlock(...)`: Destravar um mutex
+-`pthread_mutex_lock(...)`:
 
 # Semáforos
+- Mecanismo de controle de concorrência
+- Projetado nos anos 60 por Dijkstra para permitir a sincronização entre threads
+- Tipo abstrato de dados composto de:
+  - Um contador inteiro sem sinal
+  - Uma fila de threads bloqueadas
+- Operações básicas:
+  - `P(s)` / `Down(s)`: solicita acesso à região crítica
+  - `V(s)` / `Up(s)`: libera a região crítica
 
+[img estados-semaforo.png]
+
+- **Binário**: 
+  - Assume somente valores 0 e 1
+  - Funciona da _mesma forma que um mutex_
+  - Usado para **implementar exclusão mútua**
+- **Contador**: 
+  - Assume valores n ≥ 0
+  - **n** indica a quantidade de threads que podem “passar” pelo semáforo em um dado instante
+  - Usado para a _sincronização entre threads_
+
+[img semafoto-vs-mutex.png]
+
+- **Atomicidade**:
+  - As funções P() e V() precisam ser atômicas
+  - Implementações de semáforos usam spin-locks para garantir a atomicidade na execução dessas funções
+
+- `sem_init(...)`: Inicialização de um semáforo
+- `sem_destroy(...)`: Destruição de um semáforo
+- `sem_wait(...)`: Decremento de um semáforo
+- `sem_post(...)`: Incremento de um semáforo
+
+## Problemas clássicos de sincronização
+### Produtor/Consumidor
+- Duas ou mais threads compartilham um buffer circular de tamanho fixo
+- Threads produtoras: inserem dados no buffer
+- Threads consumidoras: retiram dados do buffer
+- **Cuidados**: 
+  - Produtora quer inserir, mas o buffer está cheio
+  - Consumidora quer retirar, mas o buffer está vazio
+
+### Jantar dos Filósofos
+- Filósofos em uma mesa redonda
+- Um prato de macarrão em frente à cada filósofo
+- Um garfo entre dois pratos
 
 # Deadlocks
