@@ -1,0 +1,13 @@
+## Algoritmo de Peterson
+- Não necessita de suporte de hardware
+- `FLAG[]`: vetor que indica quais threads desejam acessar a região crítica
+  - `FLAG[0]` -> Thread0
+  - `FLAG[1]` -> Thread1
+- `TURN`: decidir qual thread terá acesso em caso de disputa
+- _Inicialmente_: `FLAG[0] = FLAG[1] = TURN = 0;`
+- Solução baseada em espera ocupada (**busy waiting**)
+  - Threads esperam em um loop de teste
+  - Uso desnecessário do processador
+- **Complexidade**:
+  - Fácil de implementar para 2 threads
+  - Complexo no caso de mais threads
