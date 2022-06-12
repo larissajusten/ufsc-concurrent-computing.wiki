@@ -89,8 +89,6 @@
     - Ordem global para requisição de recursos: tarefas podem requisitar mais de um recurso, porém todas as solicitações devem ser feitas considerando-se uma ordem numérica global de recursos
     - 
 
-
-
 ## Outras questões envolvendo impasses
 
 
