@@ -44,9 +44,9 @@
 - Processadores acessam uma memória compartilhada
 - Multicores; Máquina com múltiplos processadores;
 
-Organizar a memória: UMA(centralizada) e NUMA(distribuída) <b/r>
-**UMA:** Acessos levam o mesmo tempo (previsibilidade) <b/r>
-**NUMA:** Tempo de acesso depende se memória local ou remota <b/r> 
+Organizar a memória: UMA(centralizada) e NUMA(distribuída) <br/>
+**UMA:** Acessos levam o mesmo tempo (previsibilidade) <br/>
+**NUMA:** Tempo de acesso depende se memória local ou remota <br/> 
 
 #### Aceleradores
 - Utilizados em conjunto com CPUs para acelerar determinados tipos de computação
@@ -54,7 +54,7 @@ Organizar a memória: UMA(centralizada) e NUMA(distribuída) <b/r>
 
 #### Multicomputadores
 - NORMA: NO Remote Memory Access
-  - Computadores inteiros replicados: `cada um com sua própria memória` <b/r>
+  - Computadores inteiros replicados: `cada um com sua própria memória` <br/>
   - Comunicação via rede
 - NOW; COW; Grid/Grade; Cloud/Nuvem;
 
