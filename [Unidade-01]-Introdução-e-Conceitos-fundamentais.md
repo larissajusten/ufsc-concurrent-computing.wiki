@@ -44,9 +44,9 @@
 - Processadores acessam uma memória compartilhada
 - Multicores; Máquina com múltiplos processadores;
 
-Organizar a memória: UMA(centralizada) e NUMA(distribuída)
-**UMA:** Acessos levam o mesmo tempo (previsibilidade)
-**NUMA:** Tempo de acesso depende se memória local ou remota 
+Organizar a memória: UMA(centralizada) e NUMA(distribuída) </br>
+**UMA:** Acessos levam o mesmo tempo (previsibilidade) </br>
+**NUMA:** Tempo de acesso depende se memória local ou remota </br> 
 
 #### Aceleradores
 - Utilizados em conjunto com CPUs para acelerar determinados tipos de computação
