@@ -22,10 +22,10 @@ Multiprogramação. Multitarefa. Execução concorrente. Recursos compartilhados
   - ✅ AF 1.2 - Linguagem C (04/05) `questionário`
 - [Unidade 2](https://github.com/larissajusten/ufsc-concurrent-computing/wiki/%5BUnidade-2%5D-Processos,-Threads,-Mutexes,-Sem%C3%A1foros,-Problemas-de-sincroniza%C3%A7%C3%A3o-e-deadlocks) - Processos, Threads, Mutexes, Semáforos, Problemas de sincronização e deadlocks
   - ✅ AF 2.1 - Processos (11/05) `exercício`
-  - ⛔ AF 2.2 - Threads (18/05) `exercício`
-  - ⛔ AF 2.3 - Processos e Threads (18/05) `questionário`
-  - ⛔ AF 2.4 - Mutexes (25/05) `exercício`
-  - ⛔ AF 2.5 - Semáforos (01/06) `exercício`
-  - ⛔ AF 2.6 - Mutexes e Semáforos (01/06) `questionário`
-  - ⛔ AF 2.7 - Deadlocks (10/06) `questionário`
-  - ⛔ AF 2.8 - Deadlocks (10/06) `exercício`
+  - ✅ AF 2.2 - Threads (18/05) `exercício`
+  - ✅ AF 2.3 - Processos e Threads (18/05) `questionário`
+  - ✅ AF 2.4 - Mutexes (25/05) `exercício`
+  - ✅ AF 2.5 - Semáforos (01/06) `exercício`
+  - ✅ AF 2.6 - Mutexes e Semáforos (01/06) `questionário`
+  - ✅ AF 2.7 - Deadlocks (10/06) `questionário`
+  - ✅ AF 2.8 - Deadlocks (10/06) `exercício`
